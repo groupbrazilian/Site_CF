@@ -1,0 +1,610 @@
+{
+  "name": "CF Industrial",
+  "version": "1.2",
+  "updated": "2026-12-09",
+  "pillars": [
+    "Precisão",
+    "Solução",
+    "Confiança"
+  ],
+  "voice": "Técnica, direta e próxima. Explica aplicações com clareza, apresenta dados verificáveis e orienta o próximo passo sem exagero.",
+  "tagline": "Soluções industriais, da ideia à fabricação.",
+  "colors": {
+    "primary": "#FF6B00",
+    "secondary": "#171717",
+    "paper": "#FFFFFF",
+    "surface": "#F5F3EF",
+    "warm": "#FFE9D8",
+    "text": "#262626",
+    "muted": "#595959",
+    "border": "#767676",
+    "inkOrange": "#A33F00",
+    "success": "#17643B",
+    "successBg": "#EAF6EE",
+    "error": "#A82323",
+    "errorBg": "#FDEDEB",
+    "warning": "#755300",
+    "warningBg": "#FFF4D6",
+    "info": "#1B5076",
+    "infoBg": "#EDF4FA",
+    "line": "#D8D4CE",
+    "section": "#FAF8F5",
+    "rule": "#E5DFD8",
+    "warmBorder": "#EAC5A8"
+  },
+  "fonts": {
+    "display": {
+      "family": "Bebas Neue",
+      "weight": 400,
+      "file": "assets/fonts/BebasNeue-Regular.ttf",
+      "use": "Títulos curtos; não usar em parágrafos.",
+      "fallback": "Roboto, sans-serif"
+    },
+    "body": {
+      "family": "Roboto",
+      "fallback": "Segoe UI, sans-serif",
+      "weights": [
+        400,
+        700
+      ],
+      "files": [
+        "assets/fonts/Roboto-Regular.ttf",
+        "assets/fonts/Roboto-Bold.ttf"
+      ],
+      "use": "Descrições, aplicações, legendas, preços e dados técnicos."
+    }
+  },
+  "print": {
+    "default": "Fundo branco ou claro, texto escuro e detalhes laranja.",
+    "alternate": "Fundo laranja com texto preto; reservar branco para áreas de respiro.",
+    "blackTextCMYK": [
+      0,
+      0,
+      0,
+      100
+    ],
+    "orangeCMYK": "Definir por conversão ICC e prova física da gráfica; não há equivalência universal de HEX para CMYK.",
+    "richBlack": "Somente áreas grandes e fórmula validada pela gráfica; não usar em texto pequeno.",
+    "smallReverseText": "Não usar branco pequeno/condensado sobre grandes fundos pretos como padrão.",
+    "minimumBodyPt": 10,
+    "minimumCaptionPt": 9,
+    "bleed": "Conforme gabarito da gráfica.",
+    "folderReference": {
+      "mediaMm": [
+        300,
+        213
+      ],
+      "trimMm": [
+        297,
+        210
+      ],
+      "bleedMm": 1.5,
+      "safeMmFromMediaEdge": 6.5
+    }
+  },
+  "digital": {
+    "normalTextMinContrast": 4.5,
+    "largeTextMinContrast": 3,
+    "controlMinContrast": 3,
+    "bodyPx": 16,
+    "captionMinPx": 14,
+    "tapTargetPx": 44,
+    "minimumFontWeight": 400
+  },
+  "assets": {
+    "reference": "assets/icons/logo-cf-industrial.png",
+    "symbol": "assets/marca-cf/simbolo-cf-laranja.svg",
+    "symbolBlack": "assets/marca-cf/simbolo-cf-preto.svg",
+    "symbolWhite": "assets/marca-cf/simbolo-cf-branco.svg",
+    "element": "assets/marca-cf/trilho-cf.svg",
+    "provenance": "Símbolo vetorial normalizado a partir do PNG fornecido; o SVG legado não é usado. Trilho derivado do contorno gráfico das peças existentes."
+  },
+  "typographyRoles": [
+    {
+      "role": "h1",
+      "family": "Bebas Neue",
+      "weight": 400,
+      "size": "64–104 px",
+      "lineHeight": "1.02",
+      "letterSpacing": "0.01em",
+      "textTransform": "uppercase",
+      "printSize": "44 pt"
+    },
+    {
+      "role": "h2",
+      "family": "Bebas Neue",
+      "weight": 400,
+      "size": "42–64 px",
+      "lineHeight": "1.05",
+      "letterSpacing": "0.01em",
+      "textTransform": "uppercase",
+      "printSize": "30 pt"
+    },
+    {
+      "role": "h3",
+      "family": "Roboto",
+      "weight": 700,
+      "size": "24 px",
+      "lineHeight": "1.25",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "15 pt"
+    },
+    {
+      "role": "h4",
+      "family": "Roboto",
+      "weight": 700,
+      "size": "20 px",
+      "lineHeight": "1.3",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "12 pt"
+    },
+    {
+      "role": "h5",
+      "family": "Roboto",
+      "weight": 700,
+      "size": "18 px",
+      "lineHeight": "1.4",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "11 pt"
+    },
+    {
+      "role": "h6",
+      "family": "Roboto",
+      "weight": 700,
+      "size": "16 px",
+      "lineHeight": "1.4",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "10 pt"
+    },
+    {
+      "role": "body-lg",
+      "family": "Roboto",
+      "weight": 400,
+      "size": "20 px",
+      "lineHeight": "1.6",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "12 pt"
+    },
+    {
+      "role": "body",
+      "family": "Roboto",
+      "weight": 400,
+      "size": "16 px",
+      "lineHeight": "1.6",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "10 pt"
+    },
+    {
+      "role": "body-sm",
+      "family": "Roboto",
+      "weight": 400,
+      "size": "14 px",
+      "lineHeight": "1.55",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "9 pt"
+    },
+    {
+      "role": "caption",
+      "family": "Roboto",
+      "weight": 400,
+      "size": "14 px",
+      "lineHeight": "1.5",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "9 pt"
+    },
+    {
+      "role": "label",
+      "family": "Roboto",
+      "weight": 700,
+      "size": "14 px",
+      "lineHeight": "1.4",
+      "letterSpacing": "0.08em",
+      "textTransform": "uppercase",
+      "printSize": "9 pt"
+    },
+    {
+      "role": "helper",
+      "family": "Roboto",
+      "weight": 400,
+      "size": "14 px",
+      "lineHeight": "1.5",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "9 pt"
+    },
+    {
+      "role": "button",
+      "family": "Roboto",
+      "weight": 700,
+      "size": "15 px",
+      "lineHeight": "1.35",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "9 pt"
+    },
+    {
+      "role": "code",
+      "family": "Consolas",
+      "weight": 400,
+      "size": "14 px",
+      "lineHeight": "1.5",
+      "letterSpacing": "0",
+      "textTransform": "none",
+      "printSize": "9 pt"
+    }
+  ],
+  "colorSpecifications": {
+    "primary": {
+      "hex": "#FF6B00",
+      "rgb": [
+        255,
+        107,
+        0
+      ],
+      "hsl": {
+        "h": 25.2,
+        "s": 100.0,
+        "l": 50.0
+      },
+      "semanticRole": "primary"
+    },
+    "secondary": {
+      "hex": "#171717",
+      "rgb": [
+        23,
+        23,
+        23
+      ],
+      "hsl": {
+        "h": 0.0,
+        "s": 0.0,
+        "l": 9.0
+      },
+      "semanticRole": "secondary"
+    },
+    "paper": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "hsl": {
+        "h": 0.0,
+        "s": 0.0,
+        "l": 100.0
+      },
+      "semanticRole": "neutral"
+    },
+    "surface": {
+      "hex": "#F5F3EF",
+      "rgb": [
+        245,
+        243,
+        239
+      ],
+      "hsl": {
+        "h": 40.0,
+        "s": 23.1,
+        "l": 94.9
+      },
+      "semanticRole": "neutral"
+    },
+    "warm": {
+      "hex": "#FFE9D8",
+      "rgb": [
+        255,
+        233,
+        216
+      ],
+      "hsl": {
+        "h": 26.2,
+        "s": 100.0,
+        "l": 92.4
+      },
+      "semanticRole": "decorative"
+    },
+    "text": {
+      "hex": "#262626",
+      "rgb": [
+        38,
+        38,
+        38
+      ],
+      "hsl": {
+        "h": 0.0,
+        "s": 0.0,
+        "l": 14.9
+      },
+      "semanticRole": "neutral"
+    },
+    "muted": {
+      "hex": "#595959",
+      "rgb": [
+        89,
+        89,
+        89
+      ],
+      "hsl": {
+        "h": 0.0,
+        "s": 0.0,
+        "l": 34.9
+      },
+      "semanticRole": "neutral"
+    },
+    "border": {
+      "hex": "#767676",
+      "rgb": [
+        118,
+        118,
+        118
+      ],
+      "hsl": {
+        "h": 0.0,
+        "s": 0.0,
+        "l": 46.3
+      },
+      "semanticRole": "neutral"
+    },
+    "inkOrange": {
+      "hex": "#A33F00",
+      "rgb": [
+        163,
+        63,
+        0
+      ],
+      "hsl": {
+        "h": 23.2,
+        "s": 100.0,
+        "l": 32.0
+      },
+      "semanticRole": "accent"
+    },
+    "success": {
+      "hex": "#17643B",
+      "rgb": [
+        23,
+        100,
+        59
+      ],
+      "hsl": {
+        "h": 148.1,
+        "s": 62.6,
+        "l": 24.1
+      },
+      "semanticRole": "feedback"
+    },
+    "successBg": {
+      "hex": "#EAF6EE",
+      "rgb": [
+        234,
+        246,
+        238
+      ],
+      "hsl": {
+        "h": 140.0,
+        "s": 40.0,
+        "l": 94.1
+      },
+      "semanticRole": "feedback"
+    },
+    "error": {
+      "hex": "#A82323",
+      "rgb": [
+        168,
+        35,
+        35
+      ],
+      "hsl": {
+        "h": 0.0,
+        "s": 65.5,
+        "l": 39.8
+      },
+      "semanticRole": "feedback"
+    },
+    "errorBg": {
+      "hex": "#FDEDEB",
+      "rgb": [
+        253,
+        237,
+        235
+      ],
+      "hsl": {
+        "h": 6.7,
+        "s": 81.8,
+        "l": 95.7
+      },
+      "semanticRole": "feedback"
+    },
+    "warning": {
+      "hex": "#755300",
+      "rgb": [
+        117,
+        83,
+        0
+      ],
+      "hsl": {
+        "h": 42.6,
+        "s": 100.0,
+        "l": 22.9
+      },
+      "semanticRole": "feedback"
+    },
+    "warningBg": {
+      "hex": "#FFF4D6",
+      "rgb": [
+        255,
+        244,
+        214
+      ],
+      "hsl": {
+        "h": 43.9,
+        "s": 100.0,
+        "l": 92.0
+      },
+      "semanticRole": "feedback"
+    },
+    "info": {
+      "hex": "#1B5076",
+      "rgb": [
+        27,
+        80,
+        118
+      ],
+      "hsl": {
+        "h": 205.1,
+        "s": 62.8,
+        "l": 28.4
+      },
+      "semanticRole": "feedback"
+    },
+    "infoBg": {
+      "hex": "#EDF4FA",
+      "rgb": [
+        237,
+        244,
+        250
+      ],
+      "hsl": {
+        "h": 207.7,
+        "s": 56.5,
+        "l": 95.5
+      },
+      "semanticRole": "feedback"
+    },
+    "line": {
+      "hex": "#D8D4CE",
+      "rgb": [
+        216,
+        212,
+        206
+      ],
+      "hsl": {
+        "h": 36.0,
+        "s": 11.4,
+        "l": 82.7
+      },
+      "semanticRole": "neutral"
+    },
+    "section": {
+      "hex": "#FAF8F5",
+      "rgb": [
+        250,
+        248,
+        245
+      ],
+      "hsl": {
+        "h": 36.0,
+        "s": 33.3,
+        "l": 97.1
+      },
+      "semanticRole": "neutral"
+    },
+    "rule": {
+      "hex": "#E5DFD8",
+      "rgb": [
+        229,
+        223,
+        216
+      ],
+      "hsl": {
+        "h": 32.3,
+        "s": 20.0,
+        "l": 87.3
+      },
+      "semanticRole": "neutral"
+    },
+    "warmBorder": {
+      "hex": "#EAC5A8",
+      "rgb": [
+        234,
+        197,
+        168
+      ],
+      "hsl": {
+        "h": 26.4,
+        "s": 61.1,
+        "l": 78.8
+      },
+      "semanticRole": "neutral"
+    }
+  },
+  "motion": {
+    "backgroundMs": [
+      18000,
+      24000
+    ],
+    "revealMs": 480,
+    "componentMs": 160,
+    "modalMs": 200,
+    "tooltipMs": 120,
+    "easing": "cubic-bezier(.2,.7,.2,1)",
+    "reducedMotion": "Disable all animations and transitions",
+    "pauseOffscreen": true
+  },
+  "componentSpecifications": [
+    {
+      "component": "Botões",
+      "geometry": "Altura ≥ 46 px; padding 12 × 18 px; raio 6 px; Roboto 700 / 15 px.",
+      "states": "Default, hover, active, focus-visible e disabled; transição 160 ms.",
+      "accessibility": "Usar button para ação e link para navegação; nome claro; Enter/Espaço."
+    },
+    {
+      "component": "Inputs",
+      "geometry": "Altura ≥ 48 px; padding 12 px; borda 1 px; raio 6 px; corpo 16 px.",
+      "states": "Vazio, preenchido, foco, inválido e disabled; rótulo sempre visível.",
+      "accessibility": "label associado; erro via aria-invalid e aria-describedby; não usar placeholder como rótulo."
+    },
+    {
+      "component": "Cards",
+      "geometry": "Padding 24–32 px; raio 12 px; intervalo 20–24 px; borda decorativa #D8D4CE.",
+      "states": "Hover eleva até 2 px se interativo; 160 ms.",
+      "accessibility": "Cartão informativo não recebe foco; ação interna tem seu próprio controle."
+    },
+    {
+      "component": "Navbar",
+      "geometry": "Área até 1440 px; margens ≥ 16 px; controles ≥ 44 px; links 14 px.",
+      "states": "Atual com aria-current; hover, foco e menu móvel expandido.",
+      "accessibility": "Menu por botão nativo com aria-expanded; Escape fecha; sem aprisionar foco."
+    },
+    {
+      "component": "Seções",
+      "geometry": "Largura de leitura até 1120 px; padding vertical 72–104 px; mobile 48–64 px.",
+      "states": "Entrada 480 ms / ease-out; fundo decorativo 18–24 s.",
+      "accessibility": "Título e âncora permanentes; conteúdo visível sem JavaScript."
+    },
+    {
+      "component": "Modais",
+      "geometry": "Largura até 480 px; padding 30 px; raio 12 px; backdrop preto 55%.",
+      "states": "Abrir 200 ms / fechar imediato; fundo bloqueado pelo dialog nativo.",
+      "accessibility": "Nome via aria-labelledby; foco inicial; Tab contido; Escape fecha e devolve foco."
+    },
+    {
+      "component": "Badges",
+      "geometry": "Padding 6 × 10 px; raio 4 px; Roboto 700 / 14 px.",
+      "states": "Sem animação contínua; mudança de estado discreta.",
+      "accessibility": "Texto de estado sempre presente; cor não é a única indicação."
+    },
+    {
+      "component": "Tooltips",
+      "geometry": "Máximo 240 px; padding 10 × 12 px; raio 6 px; texto 14 px; base grafite.",
+      "states": "Aparecer 120 ms; mouse ou foco; fechar com Escape.",
+      "accessibility": "aria-describedby; conteúdo persistente ao passar o mouse; dica não contém ação essencial."
+    }
+  ],
+  "opacityVariants": {
+    "orange6": "rgba(255,107,0,.06)",
+    "orange12": "rgba(255,107,0,.12)",
+    "orange24": "rgba(255,107,0,.24)",
+    "white92": "rgba(255,255,255,.92)",
+    "textOpacity": 1
+  }
+}

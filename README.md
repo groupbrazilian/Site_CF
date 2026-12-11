@@ -43,7 +43,7 @@ Site institucional estático da **CF Industrial**, desenvolvido em HTML5, CSS3 e
 - Substituir `assets/icons/logo-cf-industrial.svg` pela logo oficial, mantendo o mesmo nome ou atualizando os caminhos.
 - Substituir todas as imagens temporárias `.webp` por fotografias reais da CF Industrial.
 - Confirmar materiais, dimensões, espessuras, tolerâncias e capacidades das máquinas antes de adicionar números técnicos.
-- Confirmar o e-mail definitivo. O projeto usa provisoriamente `contato@cfindustria.com.br`, encontrado em cadastro público/site antigo.
+- Confirmar o e-mail definitivo. O projeto usa provisoriamente `contato@cfindustrial.com.br`, encontrado em cadastro público/site antigo.
 - Confirmar telefone `(41) 3798-5782` e WhatsApp `(41) 98751-7276` — estes vieram do briefing do projeto.
 - Testar links, WhatsApp e navegação mobile.
 - Validar Schema no Rich Results Test/Schema.org Validator.

@@ -1,0 +1,23 @@
+{
+  "source": "assets/icons/logo-cf-industrial.png",
+  "sourceSize": [
+    800,
+    800
+  ],
+  "glyphBounds": [
+    203,
+    188,
+    613,
+    612
+  ],
+  "vectorViewBox": [
+    0,
+    0,
+    410,
+    424
+  ],
+  "colorNormalized": "#FF6B00",
+  "note": "Símbolo reconstruído a partir do PNG fornecido; não se usou o SVG legado que apresenta outro desenho.",
+  "shapeIoU": 0.9895247863247864,
+  "verification": "Comparação de máscara em 410 × 424 px; binarização do PNG e rasterização do vetor."
+}

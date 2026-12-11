@@ -1,0 +1,119 @@
+/* CF Industrial | tokens de referência v1.2 | 09/12/2026
+   Aplicação opt-in: este arquivo não altera o site nem o catálogo automaticamente.
+   Cores RGB/sRGB para tela. Impressão: usar ICC e prova da gráfica. */
+:root{
+  --cf-primary: #FF6B00;
+  --cf-secondary: #171717;
+  --cf-paper: #FFFFFF;
+  --cf-surface: #F5F3EF;
+  --cf-warm: #FFE9D8;
+  --cf-text: #262626;
+  --cf-muted: #595959;
+  --cf-border: #767676;
+  --cf-inkOrange: #A33F00;
+  --cf-success: #17643B;
+  --cf-successBg: #EAF6EE;
+  --cf-error: #A82323;
+  --cf-errorBg: #FDEDEB;
+  --cf-warning: #755300;
+  --cf-warningBg: #FFF4D6;
+  --cf-info: #1B5076;
+  --cf-infoBg: #EDF4FA;
+  --cf-font-title: 'Bebas Neue', Roboto, sans-serif;
+  --cf-font-body: Roboto, 'Segoe UI', sans-serif;
+  --cf-space-unit: 4px;
+  --cf-radius-control: 6px;
+  --cf-radius-card: 12px;
+  --cf-motion-fast: 160ms;
+  --cf-motion-enter: 240ms;
+}
+
+
+
+
+
+
+
+/* Escala tipográfica e movimento v1.1 */
+:root{
+  --cf-line: #D8D4CE;
+  --cf-section: #FAF8F5;
+  --cf-rule: #E5DFD8;
+  --cf-warmBorder: #EAC5A8;
+  --cf-type-h1-size: clamp(64px,7.2vw,104px);
+  --cf-type-h1-weight: 400;
+  --cf-type-h1-line: 1.02;
+  --cf-type-h1-tracking: 0.01em;
+  --cf-type-h1-transform: uppercase;
+  --cf-type-h2-size: clamp(42px,4.4vw,64px);
+  --cf-type-h2-weight: 400;
+  --cf-type-h2-line: 1.05;
+  --cf-type-h2-tracking: 0.01em;
+  --cf-type-h2-transform: uppercase;
+  --cf-type-h3-size: 24px;
+  --cf-type-h3-weight: 700;
+  --cf-type-h3-line: 1.25;
+  --cf-type-h3-tracking: 0;
+  --cf-type-h3-transform: none;
+  --cf-type-h4-size: 20px;
+  --cf-type-h4-weight: 700;
+  --cf-type-h4-line: 1.3;
+  --cf-type-h4-tracking: 0;
+  --cf-type-h4-transform: none;
+  --cf-type-h5-size: 18px;
+  --cf-type-h5-weight: 700;
+  --cf-type-h5-line: 1.4;
+  --cf-type-h5-tracking: 0;
+  --cf-type-h5-transform: none;
+  --cf-type-h6-size: 16px;
+  --cf-type-h6-weight: 700;
+  --cf-type-h6-line: 1.4;
+  --cf-type-h6-tracking: 0;
+  --cf-type-h6-transform: none;
+  --cf-type-body-lg-size: 20px;
+  --cf-type-body-lg-weight: 400;
+  --cf-type-body-lg-line: 1.6;
+  --cf-type-body-lg-tracking: 0;
+  --cf-type-body-lg-transform: none;
+  --cf-type-body-size: 16px;
+  --cf-type-body-weight: 400;
+  --cf-type-body-line: 1.6;
+  --cf-type-body-tracking: 0;
+  --cf-type-body-transform: none;
+  --cf-type-body-sm-size: 14px;
+  --cf-type-body-sm-weight: 400;
+  --cf-type-body-sm-line: 1.55;
+  --cf-type-body-sm-tracking: 0;
+  --cf-type-body-sm-transform: none;
+  --cf-type-caption-size: 14px;
+  --cf-type-caption-weight: 400;
+  --cf-type-caption-line: 1.5;
+  --cf-type-caption-tracking: 0;
+  --cf-type-caption-transform: none;
+  --cf-type-label-size: 14px;
+  --cf-type-label-weight: 700;
+  --cf-type-label-line: 1.4;
+  --cf-type-label-tracking: 0.08em;
+  --cf-type-label-transform: uppercase;
+  --cf-type-helper-size: 14px;
+  --cf-type-helper-weight: 400;
+  --cf-type-helper-line: 1.5;
+  --cf-type-helper-tracking: 0;
+  --cf-type-helper-transform: none;
+  --cf-type-button-size: 15px;
+  --cf-type-button-weight: 700;
+  --cf-type-button-line: 1.35;
+  --cf-type-button-tracking: 0;
+  --cf-type-button-transform: none;
+  --cf-type-code-size: 14px;
+  --cf-type-code-weight: 400;
+  --cf-type-code-line: 1.5;
+  --cf-type-code-tracking: 0;
+  --cf-type-code-transform: none;
+  --cf-motion-reveal:480ms;
+  --cf-motion-modal:200ms;
+  --cf-motion-tooltip:120ms;
+  --cf-orange-06:rgba(255,107,0,.06);
+  --cf-orange-12:rgba(255,107,0,.12);
+  --cf-orange-24:rgba(255,107,0,.24);
+}

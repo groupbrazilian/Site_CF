@@ -1,99 +1,90 @@
-SITE PRINCIPAL — REVISÃO 28/10/2026
-Preservar a estrutura destas pastas no GitHub. Não altera catalogo/.
+CF INDUSTRIAL - ATUALIZAÇÃO VISUAL DO SITE - 09/12/2026
 
-404.html
-assets/css/style.css
-assets/fonts/BebasNeue-Regular.ttf
-assets/fonts/OFL-BebasNeue.txt
-assets/icons/apple-touch-icon.png
-assets/icons/favicon-96.png
-assets/icons/favicon.svg
-assets/icons/icon-192.png
-assets/icons/icon-512.png
-assets/img/corte-gravacao-laser-co2-cf-industrial.webp
-assets/img/corte-laser-metais-cf-industrial.webp
-assets/img/empresa-cf-industrial.webp
-assets/img/ferramentais-dispositivos-cf-industrial.webp
-assets/img/ferramentas-especiais-cambio-automatico.webp
-assets/img/fresagem-cf-industrial.webp
-assets/img/hero-cf-industrial.webp
-assets/img/hero-contato.webp
-assets/img/hero-corte-laser-metais.webp
-assets/img/hero-empresa.webp
-assets/img/hero-laser-co2.webp
-assets/img/hero-servicos.webp
-assets/img/hero-usinagem-cnc.webp
-assets/img/impressao-3d-cf-industrial.webp
-assets/img/maquinas-dispositivos-transmissao.webp
-assets/img/og-cf-industrial.webp
-assets/img/projetos-industriais-cf-industrial.webp
-assets/img/recuperacao-conversor-torque.webp
-assets/img/recuperacao-corpo-valvulas.webp
-assets/img/soldagem-cf-industrial.webp
-assets/img/tornearia-cf-industrial.webp
-assets/img/transmissao-automatica-cf-industrial.webp
-assets/img/usinagem-cnc-cf-industrial.webp
-assets/js/main.js
-assets/pda/ass-pda.webp
-contato/index.html
-empresa/index.html
-en/404.html
-en/contato/index.html
-en/empresa/index.html
-en/index.html
-en/projetos/index.html
-en/servicos/corte-gravacao-laser-co2/index.html
-en/servicos/corte-laser-metais/index.html
-en/servicos/ferramentais-dispositivos/index.html
-en/servicos/fresagem/index.html
-en/servicos/impressao-3d/index.html
-en/servicos/index.html
-en/servicos/soldagem/index.html
-en/servicos/tornearia/index.html
-en/servicos/usinagem-cnc/index.html
-en/transmissao-automatica/ferramentas-especiais/index.html
-en/transmissao-automatica/index.html
-en/transmissao-automatica/maquinas-dispositivos/index.html
-en/transmissao-automatica/recuperacao-conversor-torque/index.html
-en/transmissao-automatica/recuperacao-corpo-valvulas/index.html
-es/404.html
-es/contato/index.html
-es/empresa/index.html
-es/index.html
-es/projetos/index.html
-es/servicos/corte-gravacao-laser-co2/index.html
-es/servicos/corte-laser-metais/index.html
-es/servicos/ferramentais-dispositivos/index.html
-es/servicos/fresagem/index.html
-es/servicos/impressao-3d/index.html
-es/servicos/index.html
-es/servicos/soldagem/index.html
-es/servicos/tornearia/index.html
-es/servicos/usinagem-cnc/index.html
-es/transmissao-automatica/ferramentas-especiais/index.html
-es/transmissao-automatica/index.html
-es/transmissao-automatica/maquinas-dispositivos/index.html
-es/transmissao-automatica/recuperacao-conversor-torque/index.html
-es/transmissao-automatica/recuperacao-corpo-valvulas/index.html
-favicon.ico
+Aplicação do sistema de design 1.2, em português, inglês e espanhol.
+Bebas Neue 400 nos títulos e no nome da marca; Roboto 400/700 nos textos.
+Base clara, grafite, laranja com texto escuro, componentes acessíveis e animações leves.
+
+PUBLICAÇÃO
+Este pacote contém somente os arquivos alterados e as dependências novas.
+Extraia e copie mantendo a mesma estrutura de pastas do repositório.
+Não apague as outras imagens, páginas e arquivos já existentes no site.
+A pasta catalogo não foi modificada e não precisa ser substituída por este pacote.
+O domínio, DNS e integrações atuais permanecem os mesmos.
+O pacote está preparado; nenhuma publicação foi executada automaticamente.
+
+CONFERÊNCIA
+57 páginas, incluindo as rotas de redirecionamento de projetos.
+Contraste verificado nas páginas desktop e nas telas mobile selecionadas.
+Menu, submenu, Escape, movimento reduzido e formulário de orçamento em 3 idiomas.
+Formulários testados por interceptação local, sem enviar mensagens no WhatsApp.
+Links locais, âncoras, metadados e contatos conferidos.
+
+ARQUIVOS DO PACOTE
 index.html
-projetos/index.html
+404.html
+empresa/index.html
+contato/index.html
+servicos/index.html
 servicos/corte-gravacao-laser-co2/index.html
 servicos/corte-laser-metais/index.html
 servicos/ferramentais-dispositivos/index.html
 servicos/fresagem/index.html
 servicos/impressao-3d/index.html
-servicos/index.html
 servicos/soldagem/index.html
 servicos/tornearia/index.html
 servicos/usinagem-cnc/index.html
-site.webmanifest
-sitemap.xml
-transmissao-automatica/ferramentas-especiais/index.html
+projetos/index.html
 transmissao-automatica/index.html
+transmissao-automatica/ferramentas-especiais/index.html
 transmissao-automatica/maquinas-dispositivos/index.html
 transmissao-automatica/recuperacao-conversor-torque/index.html
 transmissao-automatica/recuperacao-corpo-valvulas/index.html
-assets/icons/flags/br.svg
-assets/icons/flags/es.svg
-assets/icons/flags/us.svg
+en/404.html
+en/index.html
+en/contato/index.html
+en/empresa/index.html
+en/projetos/index.html
+en/servicos/index.html
+en/transmissao-automatica/index.html
+en/servicos/corte-gravacao-laser-co2/index.html
+en/servicos/corte-laser-metais/index.html
+en/servicos/ferramentais-dispositivos/index.html
+en/servicos/fresagem/index.html
+en/servicos/impressao-3d/index.html
+en/servicos/soldagem/index.html
+en/servicos/tornearia/index.html
+en/servicos/usinagem-cnc/index.html
+en/transmissao-automatica/ferramentas-especiais/index.html
+en/transmissao-automatica/maquinas-dispositivos/index.html
+en/transmissao-automatica/recuperacao-conversor-torque/index.html
+en/transmissao-automatica/recuperacao-corpo-valvulas/index.html
+es/404.html
+es/index.html
+es/contato/index.html
+es/empresa/index.html
+es/projetos/index.html
+es/servicos/index.html
+es/transmissao-automatica/index.html
+es/servicos/corte-gravacao-laser-co2/index.html
+es/servicos/corte-laser-metais/index.html
+es/servicos/ferramentais-dispositivos/index.html
+es/servicos/fresagem/index.html
+es/servicos/impressao-3d/index.html
+es/servicos/soldagem/index.html
+es/servicos/tornearia/index.html
+es/servicos/usinagem-cnc/index.html
+es/transmissao-automatica/ferramentas-especiais/index.html
+es/transmissao-automatica/maquinas-dispositivos/index.html
+es/transmissao-automatica/recuperacao-conversor-torque/index.html
+es/transmissao-automatica/recuperacao-corpo-valvulas/index.html
+assets/css/style.css
+assets/js/main.js
+assets/fonts/BebasNeue-Regular.ttf
+assets/fonts/Roboto-Regular.ttf
+assets/fonts/Roboto-Bold.ttf
+assets/fonts/OFL-BebasNeue.txt
+assets/fonts/OFL-Roboto.txt
+assets/marca-cf/tokens-cf.css
+assets/marca-cf/simbolo-cf-laranja.svg
+assets/marca-cf/trilho-cf.svg
+assets/img/hero-cf-industrial.webp

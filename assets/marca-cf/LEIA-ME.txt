@@ -1,0 +1,68 @@
+CF INDUSTRIAL - SISTEMA DE DESIGN
+Versão 1.2 | 09/12/2026
+
+COMECE AQUI
+Abra sistema-design-padrao.html na raiz do kit para consultar o manual.
+O PDF em output/pdf/ é a versão para leitura e compartilhamento.
+Preserve a estrutura de pastas ao extrair o ZIP.
+
+PADRÃO CENTRAL
+Nome: CF Industrial
+Primária: Laranja CF #FF6B00
+Secundária: Grafite #171717
+Pilares: Precisão, Solução, Confiança
+Tom de voz: técnico, direto e próximo.
+Títulos: Bebas Neue Regular (400).
+Leitura, contatos, dados e preços: Roboto 400/700.
+
+CORES E LEGIBILIDADE
+Sobre #FF6B00, usar texto #171717 (6,28:1).
+Sobre branco, usar texto #262626, #595959 ou #A33F00.
+Não usar texto branco sobre #FF6B00: contraste 2,86:1.
+Os pares de texto aprovados estão em contraste-cf.json.
+Os arquivos CSS e JSON são referências para aplicação deliberada.
+Não são carregados automaticamente pelo site ou pelo catálogo.
+
+IMPRESSÃO
+Preferir branco/claro com texto escuro e detalhes laranja.
+Alternativa: laranja com texto preto e painéis claros de apoio.
+Evitar letras pequenas e finas em branco sobre fundos pretos extensos.
+Preto pequeno: K100; não usar preto de registro em texto.
+A conversão do laranja para CMYK depende do perfil da gráfica.
+Confirmar perfil, limite de tinta, sangria, segurança e dobras com o fornecedor.
+Solicitar prova física. Um cálculo de contraste de tela não garante impressão.
+O PDF do manual não é um arquivo de folder nem uma certificação PDF/X.
+
+ARQUIVOS DA MARCA
+simbolo-cf-laranja.svg: símbolo normalizado, laranja CF.
+simbolo-cf-preto.svg: símbolo monocromático grafite.
+simbolo-cf-branco.svg: símbolo branco, preferencialmente digital.
+trilho-cf.svg: elemento de apoio derivado do contorno das peças anteriores.
+tokens-cf.css / tokens-cf.json: paleta e definições reutilizáveis.
+contraste-cf.json: cálculo de contraste dos pares aprovados.
+origem-e-conferencia.json: origem do símbolo e conferência de forma.
+icones-interface.svg: referências vetoriais de interface, não marcas sociais.
+
+ORIGEM E LIMITES
+O símbolo foi reconstruído em vetor a partir do PNG correto disponível em
+assets/icons/logo-cf-industrial.png. Não foi recebido um mestre vetorial
+original. O SVG antigo com desenho diferente não foi adotado nem substituído.
+Se surgir o mestre oficial original, comparar e usá-lo como fonte prioritária.
+O trilho é um elemento gráfico de apoio, não um logotipo adicional.
+Não redesenhar marcas de parceiros ou redes sociais.
+
+MANUTENÇÃO
+Toda alteração de cor/fonte/símbolo exige nova versão, revisão de contraste e
+atualização dos exemplos e arquivos do kit. Não editar artes antigas em lote
+sem conferir os respectivos formatos e condições de produção.
+
+ATUALIZAÇÃO 1.1
+Hero demonstrativa, navegação superior, escala h1-h6, funções de texto,
+HEX/RGB/HSL, transparências, estados, inputs, validação, tooltips e animações.
+O manual funciona por arquivo local. Para copiar CSS, usa a área de transferência
+quando disponível e oferece seleção manual quando o navegador não permitir.
+
+ATUALIZAÇÃO 1.2
+Roboto substitui Arial nos textos de apoio. Nome CF Industrial em Bebas Neue 400.
+Roboto local: Roboto-Regular.ttf e Roboto-Bold.ttf; licença OFL em OFL-Roboto.txt.
+Fonte obtida do repositório oficial google/fonts, pasta ofl/roboto.

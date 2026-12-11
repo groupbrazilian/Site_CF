@@ -1,0 +1,142 @@
+{
+  "version": "1.2",
+  "date": "2026-12-09",
+  "pairs": [
+    {
+      "use": "Texto principal",
+      "foreground": "#262626",
+      "background": "#FFFFFF",
+      "ratio": 15.133529408889883,
+      "normalTextAA": true,
+      "normalTextAAA": true
+    },
+    {
+      "use": "Texto secundário",
+      "foreground": "#595959",
+      "background": "#FFFFFF",
+      "ratio": 7.004729208035935,
+      "normalTextAA": true,
+      "normalTextAAA": true
+    },
+    {
+      "use": "Texto sobre superfície",
+      "foreground": "#262626",
+      "background": "#F5F3EF",
+      "ratio": 13.655582667531451,
+      "normalTextAA": true,
+      "normalTextAAA": true
+    },
+    {
+      "use": "Legenda sobre superfície",
+      "foreground": "#595959",
+      "background": "#F5F3EF",
+      "ratio": 6.320644456396076,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    },
+    {
+      "use": "Preto no laranja",
+      "foreground": "#171717",
+      "background": "#FF6B00",
+      "ratio": 6.279079228132603,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    },
+    {
+      "use": "Laranja para leitura",
+      "foreground": "#A33F00",
+      "background": "#FFFFFF",
+      "ratio": 6.425341534630454,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    },
+    {
+      "use": "Laranja para leitura / superfície",
+      "foreground": "#A33F00",
+      "background": "#F5F3EF",
+      "ratio": 5.797840022812355,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    },
+    {
+      "use": "Botão escuro / digital",
+      "foreground": "#FFFFFF",
+      "background": "#171717",
+      "ratio": 17.9278402530276,
+      "normalTextAA": true,
+      "normalTextAAA": true
+    },
+    {
+      "use": "Texto sobre tom claro",
+      "foreground": "#171717",
+      "background": "#FFE9D8",
+      "ratio": 15.280614473526452,
+      "normalTextAA": true,
+      "normalTextAAA": true
+    },
+    {
+      "use": "Confirmação",
+      "foreground": "#17643B",
+      "background": "#EAF6EE",
+      "ratio": 6.472438436767803,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    },
+    {
+      "use": "Erro",
+      "foreground": "#A82323",
+      "background": "#FDEDEB",
+      "ratio": 6.311280790818867,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    },
+    {
+      "use": "Atenção",
+      "foreground": "#755300",
+      "background": "#FFF4D6",
+      "ratio": 6.401236861691243,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    },
+    {
+      "use": "Informação",
+      "foreground": "#1B5076",
+      "background": "#EDF4FA",
+      "ratio": 7.705278358459266,
+      "normalTextAA": true,
+      "normalTextAAA": true
+    },
+    {
+      "use": "Botão terciário / hover",
+      "foreground": "#171717",
+      "background": "#FFE9D8",
+      "ratio": 15.280614473526452,
+      "normalTextAA": true,
+      "normalTextAAA": true
+    },
+    {
+      "use": "Estado desabilitado",
+      "foreground": "#595959",
+      "background": "#F5F3EF",
+      "ratio": 6.320644456396076,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    },
+    {
+      "use": "Link no rodapé escuro",
+      "foreground": "#FF6B00",
+      "background": "#171717",
+      "ratio": 6.279079228132603,
+      "normalTextAA": true,
+      "normalTextAAA": false
+    }
+  ],
+  "prohibited": [
+    {
+      "foreground": "#FFFFFF",
+      "background": "#FF6B00",
+      "ratio": 2.855170256923058,
+      "reason": "Falha para texto normal e grande."
+    }
+  ]
+}
